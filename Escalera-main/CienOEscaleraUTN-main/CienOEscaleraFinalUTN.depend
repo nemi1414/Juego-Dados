@@ -1,0 +1,302 @@
+# depslib dependency file v1.0
+1718385288 source:c:\users\juani\onedrive\documentos\codeblocks\guia6\cienoescalerafinalutn\modounjugador.cpp
+	<iostream>
+	<ctime>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1718371140 c:\users\juani\onedrive\documentos\codeblocks\guia6\cienoescalerafinalutn\misfunciones.h
+
+1718383535 source:c:\users\juani\onedrive\documentos\codeblocks\guia6\cienoescalerafinalutn\main.cpp
+	<iostream>
+	<ctime>
+	"misFunciones.h"
+
+1718374467 source:c:\users\juani\onedrive\documentos\codeblocks\guia6\cienoescalerafinalutn\dados.cpp
+	<iostream>
+	"rlutil.h"
+	"misFunciones.h"
+
+1718385513 c:\users\juani\onedrive\documentos\codeblocks\guia6\cienoescalerafinalutn\funciones.h
+	<iostream>
+	<ctime>
+	<iostream>
+	<cstdlib>
+	<cstdio>
+	<ctime>
+
+1718371080 c:\users\juani\onedrive\documentos\codeblocks\guia6\cienoescalerafinalutn\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\dados.cpp
+	<iostream>
+	"rlutil.h"
+
+1719802898 c:\users\pc\onedrive\escritorio\cienoescalerautn\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1719802898 c:\users\pc\onedrive\escritorio\cienoescalerautn\misfunciones.h
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\main.cpp
+	<iostream>
+	<ctime>
+	"misFunciones.h"
+	"rlutil.h"
+
+1720155899 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\dados.cpp
+	<iostream>
+	"rlutil.h"
+
+1720126601 c:\users\xxjul\onedrive\escritorio\cienoescalerautn\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1720129698 c:\users\xxjul\onedrive\escritorio\cienoescalerautn\misfunciones.h
+
+1720127000 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\main.cpp
+	<iostream>
+	"misFunciones.h"
+
+1720127905 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\modounjugador.cpp
+	<iostream>
+	<ctime>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1720126601 c:\users\xxjul\onedrive\escritorio\cienoescalerautn\funciones.h
+
+1720177062 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\puntaje.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1720127435 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\funciones.cpp
+	<iostream>
+	<ctime>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1720156657 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\simulacion.cpp
+	<iostream>
+	<ctime>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\funciones.cpp
+	<iostream>
+	<ctime>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1719802898 c:\users\pc\onedrive\escritorio\cienoescalerautn\funciones.h
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\modounjugador.cpp
+	<iostream>
+	<ctime>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\simulacion.cpp
+	<iostream>
+	<ctime>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\puntaje.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1718668030 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\puntuacionmaxima.cpp
+	<iostream>
+
+1720177331 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\mododosjugadores.cpp
+	<iostream>
+	<ctime>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1720129698 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\menu.cpp
+	<iostream>
+	"rlutil.h"
+	"misFunciones.h"
+
+1720154296 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\ranking.cpp
+	<iostream>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1720155181 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\reglas.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1719196374 c:\users\xxjul\onedrive\escritorio\cienoescalerautn\misfunciones.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1720127119 source:c:\users\xxjul\onedrive\escritorio\cienoescalerautn\misfunciones.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\menu.cpp
+	<iostream>
+	"rlutil.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\misfunciones.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\mododosjugadores.cpp
+	<iostream>
+	<ctime>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\ranking.cpp
+	<iostream>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1719802898 source:c:\users\pc\onedrive\escritorio\cienoescalerautn\reglas.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\dados.cpp
+	<iostream>
+	"rlutil.h"
+
+1760541532 c:\users\juani\downloads\escalera-main\cienoescalerautn-main\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\funciones.cpp
+	<iostream>
+	<ctime>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1760541532 c:\users\juani\downloads\escalera-main\cienoescalerautn-main\funciones.h
+
+1760541532 c:\users\juani\downloads\escalera-main\cienoescalerautn-main\misfunciones.h
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\main.cpp
+	<iostream>
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\menu.cpp
+	<iostream>
+	"rlutil.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\misfunciones.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\mododosjugadores.cpp
+	<iostream>
+	<ctime>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\modounjugador.cpp
+	<iostream>
+	<ctime>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\puntaje.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\ranking.cpp
+	<iostream>
+	"rlutil.h"
+	"funciones.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\reglas.cpp
+	<iostream>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
+1760541532 source:c:\users\juani\downloads\escalera-main\cienoescalerautn-main\simulacion.cpp
+	<iostream>
+	<ctime>
+	"funciones.h"
+	"rlutil.h"
+	"misFunciones.h"
+
